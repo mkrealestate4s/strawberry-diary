@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:43:29.340Z",
+  "generatedAt": "2026-12-13T17:22:15.641Z",
   "startDate": "2026-09-05",
   "records": [
     {
@@ -1089,6 +1089,68 @@
       "photoCount": 0,
       "memo": "",
       "created": "2026-11-28T12:22:00.000Z"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "",
+      "types": [],
+      "planters": [],
+      "plants": [],
+      "temp": 13,
+      "hum": 60,
+      "water": null,
+      "fert": null,
+      "fertMemo": "",
+      "leaves": null,
+      "runners": null,
+      "flowers": null,
+      "fruits": null,
+      "hc": null,
+      "hg": null,
+      "brix": null,
+      "pests": [],
+      "weather": null,
+      "photos": [
+        {
+          "src": "photos/43565eb736e7-A1-20261213_130951.jpg",
+          "thumb": "photos/43565eb736e7-A1-20261213_130951-t.jpg",
+          "name": "20261213_130951.jpg",
+          "planter": "A"
+        },
+        {
+          "src": "photos/43565eb736e7-A2-20261213_130949.jpg",
+          "thumb": "photos/43565eb736e7-A2-20261213_130949-t.jpg",
+          "name": "20261213_130949.jpg",
+          "planter": "A"
+        },
+        {
+          "src": "photos/43565eb736e7-B1-20261213_130953.jpg",
+          "thumb": "photos/43565eb736e7-B1-20261213_130953-t.jpg",
+          "name": "20261213_130953.jpg",
+          "planter": "B"
+        },
+        {
+          "src": "photos/43565eb736e7-C1-20261213_130957.jpg",
+          "thumb": "photos/43565eb736e7-C1-20261213_130957-t.jpg",
+          "name": "20261213_130957.jpg",
+          "planter": "C"
+        },
+        {
+          "src": "photos/43565eb736e7-C2-20261213_130956.jpg",
+          "thumb": "photos/43565eb736e7-C2-20261213_130956-t.jpg",
+          "name": "20261213_130956.jpg",
+          "planter": "C"
+        },
+        {
+          "src": "photos/43565eb736e7-D1-20261213_130959.jpg",
+          "thumb": "photos/43565eb736e7-D1-20261213_130959-t.jpg",
+          "name": "20261213_130959.jpg",
+          "planter": "D"
+        }
+      ],
+      "photoCount": 6,
+      "memo": "",
+      "created": "2026-12-13T04:11:00.000Z"
     }
   ],
   "plants": [
